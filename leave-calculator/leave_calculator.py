@@ -52,7 +52,7 @@ def main():
         print("Please enter a number of days.")
         return
 
-    leave += min(carry_over, 5)
+    leave += min(carry_over, 3)
 
     try:
         leave_taken = float(input("Enter days of leave taken this year: "))
