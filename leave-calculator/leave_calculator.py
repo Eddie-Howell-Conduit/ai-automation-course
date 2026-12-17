@@ -2,7 +2,7 @@ from datetime import date
 
 
 def calculate_accrued_leave(check_date: date, start_date: date) -> float:
-    """Return leave earned this year since starting, rounded down to half a day."""
+    """Return leave earned this year since starting, rounded to the nearest half day."""
     if check_date < start_date:
         raise ValueError("The date to check is before the start date.")
 
@@ -12,8 +12,8 @@ def calculate_accrued_leave(check_date: date, start_date: date) -> float:
     accrual_start = max(year_start, start_date)
     days_elapsed = (check_date - accrual_start).days + 1
 
-    # Calculate whole half-days using integer division to round down exactly.
-    half_days_earned = (25 * 2 * days_elapsed) // days_in_year
+    # Round to the nearest whole half-day.
+    half_days_earned = round(25 * 2 * days_elapsed / days_in_year)
     return half_days_earned / 2
 
 
