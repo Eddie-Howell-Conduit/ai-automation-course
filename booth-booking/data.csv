@@ -1,0 +1,11 @@
+id,booth,start,end,note
+D01,A,09:00,09:30,Sample
+D02,A,10:00,10:30,Sample
+D03,A,11:30,12:00,Sample
+D04,A,13:00,14:00,Sample
+D05,A,15:00,15:45,
+D06,B,09:30,10:00,Sample
+D07,B,10:30,11:00,Sample
+D08,B,12:00,12:45,Sample
+D09,B,14:00,15:00,Sample
+D10,B,16:00,16:30,Sample
