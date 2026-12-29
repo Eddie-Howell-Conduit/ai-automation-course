@@ -9,6 +9,7 @@ they have earned by a chosen date. It uses Python with a Streamlit page.
 - Never put real personal data in the code. Use fictional examples and test data.
 - Follow the [leave-policy skill](.agents/skills/leave-policy/SKILL.md) for all leave calculations.
 - Do not change `leave-calculator/leave_calculator.py` unless the user explicitly asks you to.
+- Before you say a task on the leave calculator is done, go through leave-calculator/checklist.md and report each item as passed or failed, with how you checked it.
 
 ## booth-booking
 

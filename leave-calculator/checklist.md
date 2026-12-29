@@ -1,0 +1,5 @@
+- [ ] Only the expected files changed: list them and say why each one changed.
+- [ ] No secrets: no .env file, password, API key or token in the changes.
+- [ ] The app still runs: start it and say whether it starts without an error. I will open the page myself.
+- [ ] The tests still pass: run leave-calculator/run_tests.py and report each row.
+- [ ] The change does what the brief asked: go through the brief point by point.
